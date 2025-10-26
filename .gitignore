@@ -1,0 +1,20 @@
+# Ignorar ambiente virtual
+tcc_firewall/tf-env/
+
+# Arquivos temporários do Python
+__pycache__/
+*.pyc
+
+# Outros diretórios que você quiser ignorar
+.log
+.env
+.data
+.DATASET_CONFIG
+.tf-env
+tf-env/
+# Ignorar os arquivos CSV em DATASET_CONFIG
+DATASET_CONFIG/CICIDS_2018/Day2.csv
+DATASET_CONFIG/CICIDS_2018/Day3.csv
+
+# Ignorar os arquivos CSV em data
+data/CICIDS-2018 zips/02-21-2018.csv
